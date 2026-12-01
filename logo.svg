@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 116" width="120" height="116" role="img" aria-label="Nearby">
+  <defs>
+    <linearGradient id="pinGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F9CB4B"/>
+      <stop offset="1" stop-color="#F39A22"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ripples -->
+  <g fill="none" stroke="#3CB8A0" stroke-linecap="round">
+    <ellipse cx="60" cy="96" rx="56" ry="17" stroke-width="7"/>
+    <ellipse cx="60" cy="96" rx="43" ry="13" stroke-width="6"/>
+    <ellipse cx="60" cy="96" rx="31" ry="9.5" stroke-width="5"/>
+    <ellipse cx="60" cy="96" rx="19" ry="5.5" stroke-width="4.5"/>
+  </g>
+
+  <!-- big pin -->
+  <g transform="translate(60,88)">
+    <path d="M0,0 Q-20,-26 -26,-40 A26,26 0 0 1 26,-40 Q20,-26 0,0 Z"
+          fill="url(#pinGrad)" stroke="#3E2144" stroke-width="6" stroke-linejoin="round"/>
+    <circle cx="0" cy="-40" r="9.5" fill="#3E2144"/>
+  </g>
+
+  <!-- side pins -->
+  <g transform="translate(30,86) scale(0.6)">
+    <path d="M0,0 Q-20,-26 -26,-40 A26,26 0 0 1 26,-40 Q20,-26 0,0 Z" fill="#3E2144"/>
+    <circle cx="0" cy="-40" r="9.5" fill="#FFFFFF"/>
+  </g>
+  <g transform="translate(90,86) scale(0.6)">
+    <path d="M0,0 Q-20,-26 -26,-40 A26,26 0 0 1 26,-40 Q20,-26 0,0 Z" fill="#3E2144"/>
+    <circle cx="0" cy="-40" r="9.5" fill="#FFFFFF"/>
+  </g>
+</svg>
